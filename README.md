@@ -1,0 +1,1 @@
+# react-module-federation-webpack-configurations
